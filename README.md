@@ -14,5 +14,5 @@ Aucune installation n'est requise. Il suffit de télécharger les fichiers du pr
 ## 👥 Répartition du travail (Équipe)
 * **Structure & HTML** : Mohamed Amin Machich (`index.html`)
 * **Design & Style** : Mohamed Amin Elkabir (`style.css`)
-* **Logique** : Yassin Elouariachi (`sc1.js`)
+* **Logique** : Yassin Elouariachi (`script.js`)
 * **Documentation** : Rafik El Ouahidi (`README.md`)
